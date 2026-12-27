@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+playwright
+requests
+fastapi
+uvicorn
+faker
+scikit-learn
